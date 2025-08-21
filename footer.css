@@ -1,0 +1,301 @@
+.footer {
+  background-color: #f3f4f6;
+  color: #4b5563;
+  padding: 40px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: center; /*centra el contenido en la*/
+  flex-wrap: wrap;
+  gap: 80px;
+}
+
+.footer-logo {
+  max-width: 300px;
+  align-items: flex-start;
+}
+
+.footer-logo img {
+  width: 100px;
+  height: auto;
+}
+
+.footer-logo p {
+  margin: 10px 0;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.social-icons i {
+  font-size: 18px;
+  margin-right: 12px;
+  color: #6b7280;
+  transition: color 0.3s;
+}
+
+.instagram-icon:hover {
+  color: #E1306C; /* Instagram rosa */
+}
+
+.facebook-icon:hover {
+  color: #1877F2; /* Facebook azul */
+}
+
+.youtube-icon:hover {
+  color: #FF0000; /* YouTube rojo */
+}
+
+.tiktok-icon:hover {
+  color: #000000; /* TikTok negro */
+}
+
+.footer-columns {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.footer-column h4 {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column li {
+  margin-bottom: 8px;
+}
+
+.footer-column a {
+  text-decoration: none;
+  color: #6b7280;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.footer-column a:hover {
+  color: #fc3c34;
+}
+
+.footer-bottom {
+  border-top: 1px solid #e5e7eb;
+  text-align: center;
+  padding-top: 20px;
+  margin-top: 40px;
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+
+
+
+
+
+/* MODAL */
+
+.modal-overlay-m {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.modal-overlay-m.activo {
+  display: flex;
+  opacity: 1;
+}
+
+.modal-content {
+  background-color: white;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 600px;
+  height: 600px; /* Altura fija */
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transform: translateY(-20px);
+  transition: transform 0.3s ease;
+  font-family: 'Poppins', sans-serif;
+}
+
+.modal-overlay-m.activo .modal-content {
+  transform: translateY(0);
+}
+
+.modal-header {
+  background: linear-gradient(to right, #ff4136, #e63946); /* igual que el carrito */
+  color: white;
+  padding: 16px 26px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+.modal-header h2 {
+  flex: 1;
+  text-align: center;
+  margin: 0;
+  font-size: 18px;
+}
+
+.modal-close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  width: 40px;
+  height: 40px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  line-height: 1;
+}
+
+.modal-close:hover {
+  transform: rotate(90deg);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+.modal-body {
+  padding:  26px 26px 20px;
+  overflow-y: auto;
+  color: #333;
+  font-size: 16px;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+.lista-compacta {
+  list-style: none;
+  padding-left: 0; /* Eliminamos el padding del ul */
+  margin: 0;
+}
+
+.lista-compacta li {
+  position: relative;
+  padding-left: 14px; /* Solo un poco de espacio para la viñeta */
+  margin-bottom: 10px;
+  text-align: justify;
+}
+
+.lista-compacta li::before {
+  content: "–";
+  position: absolute;
+  left: 0;
+  color: #e63946;
+  font-weight: bold;
+}
+
+
+
+/* ========================================= */
+/* ESTILOS RESPONSIVOS PARA EL FOOTER */
+/* ========================================= */
+
+/* Footer - Mobile */
+@media (max-width: 600px) {
+  .footer {
+    padding: 40px 25px !important;
+    width: 100%;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 0 !important;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .footer-logo {
+    align-items: center;
+  }
+
+  .footer-columns {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+  }
+
+  .footer-column {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .footer-column ul {
+    padding-left: 0;
+  }
+
+  .footer-bottom {
+    text-align: center;
+    font-size: 13px;
+  }
+}
+
+/* Footer - Tablet */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .footer {
+    padding: 60px 40px !important;
+    width: 100%;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 0 !important;
+    margin: 0 auto;
+    width: 100%;
+    max-width: 1100px;
+  }
+
+  .footer-logo {
+    align-items: center;
+  }
+
+  .footer-columns {
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+    width: 100%;
+  }
+
+  .footer-column {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .footer-column ul {
+    padding-left: 0;
+  }
+
+  .footer-bottom {
+    text-align: center;
+    font-size: 14px;
+    padding-top: 30px;
+  }
+}

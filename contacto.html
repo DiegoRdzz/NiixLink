@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - NixLink</title>
+  <link rel="stylesheet" href="contacto.css">
+  <link rel="stylesheet" href="resposive_contacto.css">
+  <link rel="stylesheet" href="footer.css">
+  <link rel="stylesheet" href="carrito.css">
+  <link rel="stylesheet" href="menu.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>  
+    <div class="toast-container" id="toastContainer"></div>
+ <!-- Menú principal (actualizado para móviles) -->
+<nav class="menu">
+  <div class="menu-left">
+    <a href="index.html">
+      <img src="Logotipos.png" alt="NixLink">
+    </a>
+    <ul class="menu-desktop">
+      <li><a href="index.html" class="index">Inicio</a></li>
+      <li><a href="contacto.html" class="contac">Contacto</a></li>
+    </ul>
+  </div>
+
+  <div class="menu-right">
+    <button class="cart" onclick="mostrarCarrito()">
+      <i class="bi bi-cart"></i>
+      <span id="notificacionCarrito" style="color: red;"></span>
+    </button>
+    <button class="menu-hamburguesa" id="btnHamburguesa">
+      <i class="fas fa-bars"></i>
+    </button>
+    <button class="sesion" onclick="window.location.href='login.html'">
+      <i class="fa-solid fa-user"></i> <span class="texto-sesion">Iniciar sesión</span>
+    </button>
+  </div>
+</nav>
+
+<!-- Menú desplegable móvil -->
+<div class="menu-desplegable" id="menuDesplegable">
+  <ul>
+    <li><a href="index.html" class="index">Inicio</a></li>
+    <li><a href="contacto.html" class="contac">Contacto</a></li>
+    <li><a href="login.html" class="sesion-mobile"><i class="fa-solid fa-user"></i> Iniciar sesión</a></li>
+  </ul>
+</div>
+
+  <!-- Encabezado -->
+  <div class="header">
+    <h1>Contacta con nosotros</h1>
+    <p>Estamos aquí para ayudarte a crecer en redes sociales. ¿Tienes alguna pregunta?<br>¡Contáctanos!</p>
+  </div>
+
+  <!-- Formulario y preguntas dentro del contenedor -->
+  <div class="contenedor"> 
+    <div class="formulario">
+      <h3>Envíanos un mensaje</h3>
+<form id="formContacto">
+  <div class="fila">
+    <div class="campo">
+      <label>Nombre</label>
+      <input type="text" name="nombre" placeholder="Tu nombre">
+    </div>
+    <div class="campo">
+      <label>Correo electrónico</label>
+      <input type="email" name="email" placeholder="Tu correo electrónico">
+    </div>
+  </div>
+
+  <div class="campo">
+    <label>Tipo de mensaje</label>
+    <select name="tipo_mensaje">
+      <option value="">Selecciona una opción</option>
+      <option value="pedido">Pedido personalizado</option>
+      <option value="problema">Problema con mi pedido</option>
+      <option value="duda">Dudas o preguntas generales</option>
+    </select>
+  </div>
+
+  <label>Mensaje</label>
+  <textarea name="mensaje" rows="4" placeholder="¿En qué podemos ayudarte?"></textarea>
+  <button class="enviar" type="submit"><i class="bi bi-send-fill"></i> Enviar mensaje</button>
+</form>
+
+    </div>
+
+    <div class="info-contacto">
+      <h4>Preguntas frecuentes</h4>
+
+      <div class="preguntas-scroll">
+        <div class="pregunta">¿Cómo funciona NixLink?</div>
+        <div class="respuesta">Te ayudamos a ganar seguidores reales mediante estrategias orgánicas.</div>
+
+        <div class="pregunta">¿Cuánto tiempo tarda en procesarse mi pedido?</div>
+        <div class="respuesta">Los pedidos se procesan en un rango de 1 a 12 horas.</div>
+
+        <div class="pregunta">¿Los seguidores son reales?</div>
+        <div class="respuesta">Sí, todos los seguidores provienen de cuentas reales.</div>
+
+        <div class="pregunta">¿Ofrecen garantía?</div>
+        <div class="respuesta">Sí, ofrecemos reposición gratuita en caso de caída dentro del plazo de garantía.</div>
+
+        <div class="pregunta">¿Puedo cancelar un pedido?</div>
+        <div class="respuesta">Puedes cancelar antes de que el pedido se procese. Contáctanos de inmediato.</div>
+      </div>
+
+      <hr>
+      <h5>Nuestro compromiso</h5>
+      <p>En NixLink nos comprometemos a ofrecer el mejor servicio de crecimiento en redes sociales, con atención personalizada y resultados garantizados.</p>
+      <blockquote>"Nuestro objetivo es ayudarte a crecer de forma orgánica y sostenible en todas tus redes sociales."</blockquote>
+    </div>
+  </div>
+
+<!-- Fondo oscuro detrás del carrito --> 
+<div id="overlayCarrito" class="modal-overlay" onclick="cerrarCarrito()"></div>
+
+<!-- Modal del carrito -->
+<div id="modalCarrito" class="modal-carrito">
+  <span class="cerrar-modal" onclick="cerrarCarrito()">×</span>
+
+  <!-- Encabezado -->
+  <header class="car">Tu Carrito</header>
+
+  <!-- Área con scroll para productos -->
+  <div id="carritoContenido" class="carrito-scroll">
+    <!-- Aquí se insertan los productos dinámicamente desde JS -->
+  </div>
+
+  <!-- Resumen fijo al fondo -->
+  <div class="resumen-carrito" id="resumenCarrito">
+
+    <div class="resumen-linea">
+      <span>Subtotal</span>
+      <span id="subtotal">MXN$0</span>
+    </div>
+    <div class="resumen-linea">
+      <span>IVA <small style="font-size: 0.9em; color: #6b7280; margin-left: 4px;">(16%)</small></span>
+      <span id="iva">MXN$0</span>
+    </div>
+    <hr style="border: none; border-top: 1px solid #eee; margin: 10px 0;">
+    <div class="resumen-linea total">
+      <strong>Total</strong>
+      <strong id="totalFinal">MXN$0</strong>
+    </div>
+
+    <!-- Botón Finalizar Compra -->
+    <div class="finalizar-compra-container">
+      <button class="btn-finalizar" id="btnFinalizar">Finalizar compra</button>
+    </div>
+  </div>
+</div>
+  <script src="carrito.js"></script>
+  <script>
+    // Control del menú hamburguesa
+document.getElementById('btnHamburguesa').addEventListener('click', function() {
+  const menu = document.getElementById('menuDesplegable');
+  menu.classList.toggle('active');
+  
+  // Animación del icono
+  this.querySelector('i').classList.toggle('fa-times');
+  this.querySelector('i').classList.toggle('fa-bars');
+});
+
+// Cerrar menú al hacer clic en enlace
+document.querySelectorAll('.menu-desplegable a').forEach(link => {
+  link.addEventListener('click', () => {
+    document.getElementById('menuDesplegable').classList.remove('active');
+    document.getElementById('btnHamburguesa').querySelector('i').classList.remove('fa-times');
+    document.getElementById('btnHamburguesa').querySelector('i').classList.add('fa-bars');
+  });
+});
+
+    document.addEventListener("DOMContentLoaded", function () {
+      const preguntas = document.querySelectorAll(".pregunta");
+      preguntas.forEach(pregunta => {
+        pregunta.addEventListener("click", () => {
+          const respuesta = pregunta.nextElementSibling;
+          const isVisible = respuesta.style.display === "block";
+          document.querySelectorAll(".respuesta").forEach(r => r.style.display = "none");
+          respuesta.style.display = isVisible ? "none" : "block";
+        });
+      });
+    });
+
+window.addEventListener("DOMContentLoaded", () => {
+  const params = new URLSearchParams(window.location.search);
+  if (params.get("enviado") === "1") {
+    mostrarToast("Mensaje enviado correctamente", "exito");
+  }
+});
+
+function mostrarToast(mensaje, tipo = "info") {
+  const container = document.getElementById("toastContainer");
+  const toast = document.createElement("div");
+
+  toast.className = "toast-" + tipo;
+  toast.style.cssText = `
+    background: white;
+    color: #333;
+    padding: 16px 24px;
+    margin-top: 12px;
+    border-left: 6px solid ${tipo === "error" ? "#e53935" : tipo === "success" ? "#43a047" : "#ff9800"};
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+    font-size: 16px;
+    min-width: 280px;
+    max-width: 380px;
+    animation: fadein 0.3s ease, fadeout 0.5s ease 2.5s;
+    opacity: 1;
+  `;
+  toast.textContent = mensaje;
+
+  container.appendChild(toast);
+
+  setTimeout(() => {
+    toast.remove();
+  }, 3000);
+}
+
+document.getElementById("formContacto").addEventListener("submit", async function (e) {
+  e.preventDefault();
+
+  const form = e.target;
+  const nombre = form.nombre.value.trim();
+  const email = form.email.value.trim();
+  const tipo = form.tipo_mensaje.value;
+  const mensaje = form.mensaje.value.trim();
+
+  const errores = [];
+
+  if (!nombre) errores.push("nombre");
+  if (!email) errores.push("correo electrónico");
+  if (!tipo) errores.push("tipo de mensaje");
+  if (!mensaje) errores.push("mensaje");
+
+  // Mostrar errores personalizados
+  if (errores.length > 0) {
+    if (errores.length === 1) {
+      mostrarToast(`Por favor ingresa tu ${errores[0]}`, "error");
+    } else {
+      mostrarToast("Por favor completa todos los campos obligatorios", "error");
+    }
+    return;
+  }
+
+  // Envío por fetch si no hay errores
+  try {
+    const formData = new FormData(form);
+    const response = await fetch("../php/procesar_contacto.php", {
+      method: "POST",
+      body: formData,
+    });
+
+    const result = await response.text();
+
+    if (response.ok && result.includes("success")) {
+      mostrarToast("Mensaje enviado correctamente", "success");
+      form.reset();
+    } else {
+      mostrarToast("Hubo un error al enviar el mensaje", "error");
+      console.error("Respuesta:", result);
+    }
+  } catch (error) {
+    mostrarToast("Error de red: intenta más tarde", "error");
+    console.error(error);
+  }
+});
+
+
+  </script>
+</body>
+</html>

@@ -1,0 +1,204 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: #f9f9f9;
+  color: #333;
+}
+
+.header {
+  background: linear-gradient(to right, #ff4136, #ff4136);
+  color: white;
+  text-align: center;
+  padding: 120px 20px;
+}
+
+    input, textarea, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      margin-bottom: 15px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    input:focus,
+    textarea:focus,
+    select:focus {
+      outline: none;
+      border: 2px solid #f09d9d;
+      box-shadow: 0 0 5px rgba(255, 59, 59, 0.4);
+    }
+.tab.active {
+  background: #ff4136;
+  color: white;
+}
+
+.contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 40px auto;
+  gap: 20px;
+  padding: 0 20px;
+  align-items: flex-start;
+  max-height: 700px; /* Limita la altura global */
+  overflow-y: auto;
+}
+
+.formulario {
+  flex: 1 1 600px;
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  border-top: 4px solid #ff4136;
+}
+
+.formulario h3 {
+  color: #ff4136;
+  margin-bottom: 20px;
+}
+
+.fila {
+  display: flex;
+  gap: 10px;
+}
+
+.campo {
+  flex: 1;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border: 2px solid #f09d9d;
+  box-shadow: 0 0 5px rgba(255, 59, 59, 0.4);
+}
+
+
+.enviar {
+  background: #ff4136;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.preguntas-scroll {
+  max-height: 300px; /* Ajusta la altura que se verá sin scroll */
+  overflow-y: auto;
+  margin-bottom: 10px;
+  padding-right: 5px; /* Espacio para que no corte el texto por el scroll */
+}
+
+.preguntas-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.preguntas-scroll::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.preguntas-scroll::-webkit-scrollbar-thumb {
+  background: #c2c2c2;
+  border-radius: 10px;
+}
+
+.preguntas-scroll::-webkit-scrollbar-thumb:hover {
+  background: #a0a0a0;
+}
+
+
+.info-contacto {
+  flex: 1 1 300px;
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  border-left: 5px solid #23c55e;
+  max-height: 100%; /* Le dice que respete el alto máximo del padre */
+  overflow-y: auto;
+}
+
+
+.info-contacto h4 {
+    color:#23c55e;
+    margin-bottom: 10px;
+}
+
+blockquote {
+    font-size: 12px;
+}
+
+.info-item {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.info-item i {
+  font-size: 20px;
+  color: #ff4136;
+}
+
+.social-icons span {
+  background: #e0e0e0;
+  padding: 8px;
+  margin-right: 8px;
+  border-radius: 50%;
+}
+
+h5 {
+  color: #f7c948;
+  padding-top: 10px;
+  margin-bottom: 10px;
+}
+
+blockquote {
+  font-style: italic;
+  background: #f9f9f9;
+  padding: 10px;
+  color: #6b7280;
+  border-left: 4px solid #ccc;
+  margin-top: 15px;
+}
+
+
+.pregunta {
+  background: #f1f1f1;
+  padding: 10px;
+  margin: 5px 0;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: 600;
+  font-size: 13px;
+  transition: background 0.3s ease;
+}
+
+.pregunta:hover {
+  background: #e0e0e0;
+}
+
+.respuesta {
+  display: none;
+  padding: 10px;
+  background-color: #fafafa;
+  border-left: 4px solid #23c55e;
+  border-radius: 4px;
+  margin-bottom: 10px;
+  font-size: 12px;
+  color: #333;
+}

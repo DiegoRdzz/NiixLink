@@ -1,0 +1,149 @@
+/* ========================================= */
+/* ESTILOS RESPONSIVOS GENERALES */
+/* ========================================= */
+
+/* 1. PADDING Y ESTRUCTURA GENERAL */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .uno, .dos, .tres, .cuatro {
+    padding-left: 60px !important;
+    padding-right: 60px !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .uno, .dos, .tres, .cuatro {
+    padding-left: 25px !important;
+    padding-right: 25px !important;
+  }
+}
+
+/* 2. SECCIÓN PRINCIPAL (UNO) */
+@media (max-width: 1024px) {
+  .uno {
+    flex-direction: column;
+    padding-top: 120px !important;
+    padding-bottom: 80px !important;
+    gap: 40px !important;
+  }
+
+  .info1, .info2 {
+    width: 100% !important;
+    max-width: none !important;
+  }
+
+  .p1, .titulo {
+    font-size: 34px !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .uno {
+    padding-top: 90px !important;
+    padding-bottom: 60px !important;
+  }
+
+  .p1, .titulo {
+    font-size: 28px !important;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* 3. SECCIÓN TARJETAS (DOS) */
+@media (max-width: 1024px) {
+  .info3 {
+    gap: 20px !important;
+    padding: 0 15px !important;
+  }
+
+  .tarjeta {
+    width: calc(50% - 10px) !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .info3 {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .tarjeta {
+    width: 100% !important;
+    max-width: 300px !important;
+  }
+}
+
+/* 4. SECCIÓN REDES (TRES) */
+@media (max-width: 1024px) {
+  .info4 {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px !important;
+  }
+
+  .tarjeta_insta, 
+  .tarjeta_face, 
+  .tarjeta_yt, 
+  .tarjeta_tiktok {
+    width: calc(50% - 15px) !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .info4 {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .tarjeta_insta, 
+  .tarjeta_face, 
+  .tarjeta_yt, 
+  .tarjeta_tiktok {
+    width: 100% !important;
+    max-width: 320px !important;
+  }
+}
+
+/* 5. SECCIÓN PASOS (CUATRO) */
+@media (max-width: 1024px) {
+  .pasos-contenedor {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .cuadro1, .cuadro2, .cuadro3 {
+    width: 100% !important;
+    max-width: 400px !important;
+  }
+
+  .divisor {
+    display: none !important;
+  }
+}
+
+/* 7. AJUSTES ESPECÍFICOS PARA TABLETS */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .card {
+    padding: 25px !important;
+  }
+
+  .dos, .tres {
+    padding-top: 80px !important;
+    padding-bottom: 80px !important;
+  }
+
+  .p2, .desc {
+    font-size: 16px !important;
+  }
+}
+
+/* 8. MEJORAS PARA MÓVILES PEQUEÑOS */
+@media (max-width: 400px) {
+  .uno, .dos, .tres, .cuatro {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+}

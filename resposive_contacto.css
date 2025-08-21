@@ -1,0 +1,130 @@
+/* Estilos responsivos para contacto.html */
+
+/* Tablets y laptops pequeñas */
+@media (max-width: 1024px) {
+  .header h1 {
+    font-size: 2em;
+  }
+
+  .header p {
+    font-size: 1em;
+  }
+
+  .formulario h3,
+  .info-contacto h4,
+  .info-contacto h5 {
+    font-size: 1.2em;
+  }
+
+  .formulario input,
+  .formulario textarea,
+  .formulario select {
+    font-size: 1em;
+  }
+
+  .pregunta {
+    font-size: 1em;
+  }
+
+  .respuesta {
+    font-size: 0.95em;
+  }
+
+  .info-contacto p,
+  .info-contacto blockquote {
+    font-size: 0.95em;
+  }
+}
+
+/* Móviles y tablets pequeñas */
+@media (max-width: 768px) {
+  .contenedor {
+    flex-direction: column;
+    padding: 15px;
+    max-height: unset;
+    overflow-y: unset;
+  }
+
+  .formulario {
+    width: 100%;
+    margin-bottom: 12px; /* Espacio reducido entre secciones */
+  }
+
+  .info-contacto {
+    width: 100%;
+    margin-bottom: 0;
+    max-height: unset;
+    overflow: unset;
+  }
+
+  .fila {
+    flex-direction: column;
+  }
+
+  .campo {
+    width: 100%;
+  }
+
+  .formulario h3 {
+    font-size: 1.2em;
+  }
+
+  .formulario button.enviar {
+    width: 100%;
+    padding: 12px;
+    font-size: 1em;
+  }
+
+  .preguntas-scroll {
+    max-height: 300px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+  }
+
+  .pregunta {
+    font-size: 0.95em;
+    padding: 10px;
+  }
+
+  .respuesta {
+    font-size: 0.9em;
+    padding: 0 10px 10px;
+  }
+}
+
+/* Teléfonos muy pequeños */
+@media (max-width: 480px) {
+  .header h1 {
+    font-size: 1.6em;
+  }
+
+  .header p {
+    font-size: 0.95em;
+  }
+
+  .formulario h3,
+  .info-contacto h4,
+  .info-contacto h5 {
+    font-size: 1.1em;
+  }
+
+  .formulario input,
+  .formulario textarea,
+  .formulario select,
+  .formulario label {
+    font-size: 0.95em;
+  }
+
+  .info-contacto p,
+  .info-contacto blockquote {
+    font-size: 0.9em;
+  }
+
+  .pregunta {
+    font-size: 0.9em;
+  }
+
+  .respuesta {
+    font-size: 0.85em;
+  }
+}
